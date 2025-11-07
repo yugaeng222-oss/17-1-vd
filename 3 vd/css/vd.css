@@ -1,0 +1,25 @@
+@charset "UTF-8";
+ 
+* {margin: 0; padding: 0;}
+li {list-style: none;}
+a{color: blue;text-decoration: none;}
+
+
+.wrap {width: 990px; height: 906px; margin: 0 auto;}
+
+.header {width: 785px; height: 93px;  margin: 0 auto 9px auto; margin: 0 auto 9px auto;}
+.header h1 {width: 160px; height: 65px; float: left;}
+.header .login_box {width: 300px; height: 45px; float: right;}
+.header .login_box li {height: 45px;float: left; }
+.header .login_box li a {padding: 0 10px;display: block; height: 45px; line-height: 45px;border: 1px solid red; }
+
+.header .gnb {width: 785px; height: 28px; float: left; text-align: center;
+ font-size: 0;background: #000;}
+.header .gnb li{font-size: 13px;    display:inline-block;height: 28px;}   
+/* .header .gnb li.first{margin-left: 90px;}    */
+.header .gnb li a {color:white; padding:0 25px;display:block;height: 28px;}   
+.visual {width: 990px; height: 392px; background: lightblue;}
+
+.section {width: 785px; height: 228px;margin: 32px auto 55px auto;}
+
+.footer {width: 990px; height: 96px; background: #3e3e3e;} 
